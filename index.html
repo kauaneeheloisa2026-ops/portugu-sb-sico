@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LínguaAfiada // Estudos de Português</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f0f2f5;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #6c5ce7, #a29bfe);
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            border-bottom-left-radius: 20px;
+            border-bottom-right-radius: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .grid-trilhas {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            padding: 1.5rem;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            transition: transform 0.2s, box-shadow 0.2s;
+            cursor: pointer;
+            border: 3px solid transparent;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+        }
+
+        .gramatica:hover { border-color: #ff7675; }
+        .literatura:hover { border-color: #0984e3; }
+        .redacao:hover { border-color: #00b894; }
+
+        .icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .card h3 {
+            margin-bottom: 0.5rem;
+            color: #2d3436;
+        }
+
+        .card p {
+            color: #636e72;
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 0.6rem 1.5rem;
+            border-radius: 25px;
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            transition: opacity 0.2s;
+        }
+
+        .btn:hover { opacity: 0.9; }
+        .bg-gramatica { background-color: #ff7675; }
+        .bg-literatura { background-color: #0984e3; }
+        .bg-redacao { background-color: #00b894; }
+
+        /* Placar de XP Simulado */
+        .xp-bar {
+            background: white;
+            padding: 1rem;
+            border-radius: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>⚔️ LínguaAfiada</h1>
+        <p>Domine o português do Ensino Médio e mude de nível!</p>
+    </header>
+
+    <div class="container">
+        <div class="xp-bar">
+            <span><strong>Nível 3</strong> (Estudante Iniciático)</span>
+            <span style="color: #6c5ce7; font-weight: bold;">⚡ 450 / 600 XP</span>
+        </div>
+
+        <h2>Escolha sua Missão:</h2>
+
+        <div class="grid-trilhas">
+            <div class="card gramatica">
+                <div class="icon">💬</div>
+                <h3>Gramática Sem Crise</h3>
+                <p>Aprenda sintaxe, crase e pontuação detonando os erros mais comuns da internet.</p>
+                <a href="#" class="btn bg-gramatica">Iniciar Missão</a>
+            </div>
+
+            <div class="card literatura">
+                <div class="icon">📚</div>
+                <h3>Língua no Tempo</h3>
+                <p>Viaje pelas escolas literárias e entenda o que os autores queriam dizer (com memes).</p>
+                <a href="#" class="btn bg-literatura">Viajar no Tempo</a>
+            </div>
+
+            <div class="card redacao">
+                <div class="icon">✍️</div>
+                <h3>Mestre do ENEM</h3>
+                <p>Desvende a fórmula secreta da redação nota 1000 sem mistério e sem travar.</p>
+                <a href="#" class="btn bg-redacao">Garantir o 1000</a>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
+            ]
